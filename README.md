@@ -1,8 +1,19 @@
 # doodlejumpclone
 This is my doodle jump clone; already released
 # 
-use arrow keys to run, space to jump
-get as high as you can!
+
+Controls
+
+| Key | Action |
+| :--- | :--- |
+| `A` / `Left Arrow` | Move Left |
+| `D` / `Right Arrow` | Move Right |
+| `Space` | Jump (Double-jump enabled) |
+| `R` | Restart after Game Over or Win |
+
+
+
+
 
 #image 
 <img width="689" height="1024" alt="doodlescreenie" src="https://github.com/user-attachments/assets/8d7a0f1d-25b8-4f4a-90a8-e92a13141dc7" />
