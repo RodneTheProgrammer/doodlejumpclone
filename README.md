@@ -16,6 +16,10 @@ Rodne still maintains this code to this day.
 for demo purposes, it does end at 2000 altitiude.
 
 features: 
+Uses Vector2 to simplify physics calculations 
+Double Jump - chain up to 2 jumps per landing
+Dynamic Camera - smooth camera and scrolling 
+Live altitude tracking, win condition at 2000 alttitude, game-over detection, and instant reset
 
 
 
