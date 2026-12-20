@@ -11,6 +11,19 @@ Controls
 | `Space` | Jump (Double-jump enabled) |
 | `R` | Restart after Game Over or Win |
 
+## Using this 
+
+### Prereqs:
+Python 3
+Pygame
+
+### Installation and running 
+open terminal
+`pip install pygame`
+
+### Run the game
+open terminal
+`python3 doodle.py`
 
 
 
