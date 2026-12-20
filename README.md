@@ -13,11 +13,11 @@ Controls
 
 ## Using this 
 
-### Prereqs:
+### Prereqs: 
 Python 3
 Pygame
 
-### Installation and running 
+### Installation and running (for MacOS)
 open terminal
 `pip install pygame`
 
