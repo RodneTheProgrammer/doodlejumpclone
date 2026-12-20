@@ -1,8 +1,21 @@
 # doodlejumpclone
-This is my doodle jump clone; this is releasing by December
-
+This is my doodle jump clone; already released
 # 
 use arrow keys to run, space to jump
 get as high as you can!
 
-pretty much it. good luck!
+#image 
+<img width="689" height="1024" alt="doodlescreenie" src="https://github.com/user-attachments/assets/8d7a0f1d-25b8-4f4a-90a8-e92a13141dc7" />
+
+
+
+#
+this was made by Rodne Joseph Jr in 2025.
+Rodne still maintains this code to this day. 
+
+for demo purposes, it does end at 2000 altitiude.
+
+features: 
+
+
+
